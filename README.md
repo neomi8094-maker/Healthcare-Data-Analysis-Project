@@ -69,7 +69,7 @@ I created two analytical pages with eight charts and four KPI cards.
 <img width="912" height="539" alt="Screenshot (20)" src="https://github.com/user-attachments/assets/49e1c74b-0a35-4a46-aa6a-f16504a8e561" />
 
 Dataset used
-<a href=””></a>
+<a href="https://github.com/neomi8094-maker/Healthcare-Data-Analysis-Project/blob/main/Health_Dataset%20(1).csv">Power BI Data</a>
 
 Page 1: Healthcare Overview
 
@@ -116,7 +116,7 @@ Key Insight: Arthritis had the highest average treatment cost (66,020.36), while
 ### Page 2: Healthcare Insights
 This page focuses on Health conditions across age groups, regional costs and treatment outcomes across age groups.
 
-Dashboard
+### Dashboard
 <img width="899" height="497" alt="Screenshot (22)" src="https://github.com/user-attachments/assets/65dd8341-a193-460a-a5b0-21ec9b09af30" />
 
 
@@ -140,25 +140,26 @@ Key Insight: The 18–35 age group had a higher proportion of Worsened outcomes 
 
 ## Overall Key Insights
 The analysis revealed that:
-  Diabetes was the most frequently recorded health condition.
-  Male and female records were equally distributed.
-  Rural areas accounted for the largest share of healthcare records.
-  Monitoring had the highest number of Improved outcomes.
-  Arthritis had the highest average treatment cost.
-  The 0–17 age group had the highest number of healthcare records (29), while the 51–65 and 66+ age groups had the lowest (16 each)
-  Rural records had the highest average treatment cost.
-  The 18–35 age group had a higher proportion of Worsened outcomes than the 51–65 age group.
+
+  - Diabetes was the most frequently recorded health condition.
+  - Male and female records were equally distributed.
+  - Rural areas accounted for the largest share of healthcare records.
+  - Monitoring had the highest number of Improved outcomes.
+  - Arthritis had the highest average treatment cost.
+  - The 0–17 age group had the highest number of healthcare records (29), while the 51–65 and 66+ age groups had the lowest (16 each)
+  - Rural records had the highest average treatment cost.
+  - The 18–35 age group had a higher proportion of Worsened outcomes than the 51–65 age group.
 
 These findings describe patterns within the data set and do not establish causes or prove treatment effectiveness.
 
 ## What I Learned
 Through this project, I gained practical experience in:
-  Data cleaning and preparation.
-  Creating DAX measures.
-  Building KPI cards and charts.
-  Analyzing trends and comparing categories.
-  Identifying and communicating data insights.
-  Developing multi-page dashboards using Power BI.
+  - Data cleaning and preparation.
+  - Creating DAX measures.
+  - Building KPI cards and charts.
+  - Analyzing trends and comparing categories.
+  - Identifying and communicating data insights.
+  - Developing multi-page dashboards using Power BI.
 
 ## Conclusion
 This project helped me develop my Power BI and data analysis skills by taking a raw healthcare data set, preparing it, analyzing it and presenting the results through visualization.
